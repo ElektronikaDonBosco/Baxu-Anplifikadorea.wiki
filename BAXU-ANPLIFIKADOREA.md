@@ -331,9 +331,9 @@ PedalShield-aren prezioa 52.24€-koa da (https://shop.electrosmash.com/product/
 
 Aurrekontu guztia egin eta gero, guk ateratzen dugun prezio estimatua 1.093,64€ koa izango litzateke.
 
-# 8. ONDORIOAK/KONKLUSIOAK
+# 8. ONDORIOAK
 
-Proiektu hau egin eta gero ateratzen ditugun konklusioak zenbait dira:
+Proiektu hau egin eta gero ateratzen ditugun ondorioak zenbait dira:
 
 Lehengoa  da, proteusean egiten dugun zirkuitua, berdin da amplifikagailua izatea edo pedala izatea, garrantzitsuena da denbora pasatzea hauek egiten, baina asko ezta ere eta batez ere kontzentrazio maximoa izatea, edozein lerdotasunean gaizki egin dezakezulako, eta behin dena eginda ez litzateke gustuko izango ohartzea zerbait gaizki eginda dagoela eta berriz hasieratik hastea.
 
